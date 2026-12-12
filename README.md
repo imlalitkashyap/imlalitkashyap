@@ -123,9 +123,9 @@ A full TCS iON-style exam portal with bilingual EN/HI support, question palette,
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=imlalitkashyap&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=4d9de0&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=imlalitkashyap&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=4d9de0" />
 &nbsp;
-<img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=imlalitkashyap&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&langs_count=6" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imlalitkashyap&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&langs_count=6" />
 
 </div>
 
